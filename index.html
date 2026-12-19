@@ -29,7 +29,16 @@
       --radius: 20px;
       --radius-sm: 12px;
     }
+.pub-item .pub-title {
+  display: block;
+  text-decoration: none;
+}
 
+.pub-item .pub-title:hover,
+.pub-item .pub-title:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
     html[data-theme="light"] {
       --bg: #f7f8fc;
       --surface: rgba(255,255,255,0.88);
